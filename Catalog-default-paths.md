@@ -6,7 +6,9 @@
 4. Default root local connections
 5. Connection store location (Services, Databases, etc.)
 
-> <APPNAME> may be manager, qgis2, glviewer
+```
+<APPNAME> may be manager, qgis2, glviewer
+```
 
 # Android
 
