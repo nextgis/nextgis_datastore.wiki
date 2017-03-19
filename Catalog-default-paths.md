@@ -16,7 +16,7 @@
 1. <APPROOT>/files/settings
 2. <SDCARD>/NextGIS/cache, <APPROOT>/cache
 3. <APPROOT>/files
-4. <APPROOT>, <SDCARD>/NextGIS
+4. <APPROOT>, sd card mount points /storage/... or /mnt ?
 5. <APPROOT>/files/connections
 ```
 
