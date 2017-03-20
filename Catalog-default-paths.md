@@ -46,7 +46,7 @@ SDCARD
 5. <APPROOT>/Library/Preferences/connections
 ```
 
-<APPROOT>/Library/Application Support
+~/Library/Application Support
 |- maps
 |- geodata
 |- GDAL_DATA
