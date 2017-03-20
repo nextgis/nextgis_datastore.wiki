@@ -18,7 +18,6 @@
 3. <APPROOT>/files
 4. <APPROOT>, sd card mount points /storage/... or /mnt ?
 5. <APPROOT>/files/connections
-```
 
 Tree looks like:
 SDCARD
@@ -35,6 +34,7 @@ SDCARD
   |- cache
   |- GDAL_DATA - ?
   |- projections - ?
+```
 
 # iOS
 
@@ -44,13 +44,13 @@ SDCARD
 3. <APPROOT>/Library/Application Support
 4. <APPROOT>
 5. <APPROOT>/Library/Preferences/connections
-```
 
-~/Library/Application Support
+<APPROOT>/Library/Application Support
 |- maps
 |- geodata
 |- GDAL_DATA
 |- projections
+```
 
 # Mac OS X
 
