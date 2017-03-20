@@ -20,6 +20,22 @@
 5. <APPROOT>/files/connections
 ```
 
+Tree looks like:
+SDCARD
+|-+ Android
+| |-+ data
+|   |-+ com.xxx
+|     |-+ files
+|     | |- maps
+|     | |- geodata
+|     |
+|     |- settings
+|
+|-+ NextGIS
+  |- cache
+  |- GDAL_DATA - ?
+  |- projections - ?
+
 # iOS
 
 ```
@@ -29,6 +45,12 @@
 4. <APPROOT>
 5. <APPROOT>/Library/Preferences/connections
 ```
+
+<APPROOT>/Library/Application Support
+|- maps
+|- geodata
+|- GDAL_DATA
+|- projections
 
 # Mac OS X
 
