@@ -57,7 +57,8 @@ SDCARD
 ```
 1. ~/.config/NextGIS/<APPNAME>
 2. ~/Library/Caches/<APPNAME>
-3. ~/Applications/NextGIS/Library/Frameworks/..., ~/Applications/NextGIS/Applications/<APPNAME>.app
+3. ~/Applications/NextGIS/Library/Frameworks/..., 
+   ~/Applications/NextGIS/Applications/<APPNAME>.app
 4. ~/, ~/Documents, ~/Downloads, ~/Public
 5. ~/.config/NextGIS/<APPNAME>/connections
 ```
