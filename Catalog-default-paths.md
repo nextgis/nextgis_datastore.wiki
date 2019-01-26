@@ -55,7 +55,7 @@ SDCARD
 # Mac OS X
 
 ```
-1. ~/.config/NextGIS/<APPNAME>
+1. ~/Library/Application Support/NextGIS/<APPNAME>
 2. ~/Library/Caches/<APPNAME>
 3. ~/Applications/NextGIS/Library/Frameworks/..., 
    ~/Applications/NextGIS/Applications/<APPNAME>.app
